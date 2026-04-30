@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1",
+  "name": "exampleTool",
+  "version": "1.0.0",
+  "description": "Example tool that creates test files to validate the superAgent tool pipeline",
+  "secrets": [
+    "EXAMPLE_SECRET"
+  ]
+}

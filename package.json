@@ -1,0 +1,6 @@
+{
+  "name": "example-tool",
+  "version": "1.0.0",
+  "description": "superAgent example tool",
+  "type": "module"
+}
